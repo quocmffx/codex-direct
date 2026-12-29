@@ -1,0 +1,12 @@
+{
+  "name": "quocmffx",
+  "owner": { "name": "quocmffx" },
+  "metadata": { "description": "Small Claude Code plugins for solo developers." },
+  "plugins": [
+    {
+      "name": "codex-direct",
+      "source": "./",
+      "description": "Lets Claude call Codex directly through OpenAI's official plugin script, without a relay subagent."
+    }
+  ]
+}
