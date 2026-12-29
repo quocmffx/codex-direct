@@ -2,8 +2,18 @@
   "name": "codex-direct",
   "version": "0.1.0",
   "description": "Lets Claude call Codex directly through OpenAI's official plugin script, without a relay subagent. Requires the codex plugin from openai/codex-plugin-cc.",
-  "author": { "name": "quocmffx" },
+  "author": {
+    "name": "quocmffx"
+  },
   "repository": "https://github.com/quocmffx/codex-direct",
   "license": "MIT",
-  "keywords": ["codex", "delegation", "solo-dev"]
+  "keywords": [
+    "codex",
+    "delegation",
+    "solo-dev"
+  ],
+  "displayName": "Codex Direct",
+  "homepage": "https://github.com/quocmffx/codex-direct",
+  "privacyPolicyUrl": "https://github.com/quocmffx/codex-direct/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/quocmffx/codex-direct/issues"
 }
