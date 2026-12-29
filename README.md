@@ -32,6 +32,12 @@ Then:
 
 Say "ask Codex why this test is flaky" or "give this fix to Codex", or type `/codex-direct:codex <task>`.
 
+## Data
+
+- The brief Claude writes, and any project files Codex reads while working, go to OpenAI under your own Codex account and its data settings. Nothing goes to any other service.
+- The skill runs no server and collects nothing. It writes the brief to a temporary file and deletes it after the run. The official plugin keeps its own job records on your machine.
+- The skill tells Claude not to put secrets in the brief. Codex can still read files in the folder you point it at.
+
 ## Limits
 
 - It depends on the official plugin's internal script (`codex-companion.mjs`), written against version 1.0.6. An update there can break it. If that happens, use `/codex:rescue` and open an issue here.
