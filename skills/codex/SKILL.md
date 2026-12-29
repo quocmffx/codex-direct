@@ -1,11 +1,13 @@
 ---
 name: codex
-description: Ask Codex a question or hand it a coding task by calling the official Codex plugin script directly, with no relay subagent. Use when the user says "ask Codex", "give this to Codex", "get a second opinion from Codex", or wants to continue earlier Codex work.
+description: Ask Codex a question or hand it a coding task by calling the official Codex plugin script directly, with no relay subagent. Sends the brief to OpenAI. Use only when the user asks for Codex, for example "ask Codex", "give this to Codex", "get a second opinion from Codex", or wants to continue earlier Codex work.
 ---
 
 # Codex, called directly
 
-You write the brief, run one command, and check the result yourself. Do not route it through the `codex:codex-rescue` subagent: it only forwards text and is told not to read code or check the answer.
+Use this only when the user asked for Codex: it sends the brief, and any project files Codex reads, to OpenAI under the user's own Codex account.
+
+You write the brief, run one command, and check the result yourself, so no subagent is needed in between. If the user asks for `/codex:rescue` or another Codex command, use that instead.
 
 ## 1. Write the brief
 
